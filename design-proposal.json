@@ -1,0 +1,13 @@
+{
+  "site": "tonepilatesubud",
+  "industry": "pilates-studio",
+  "style": { "primary": "#46 Tactile / Textural", "supporting": ["#33 Organic / Biomorphic"], "layout": ["#62 Asymmetric Grid", "#27 Bento Grid"], "interaction": ["#73 Morphing UI", "#71 Micro-interaction-Driven"] },
+  "fonts": ["Ramona"],
+  "palette": ["#52633D", "#F2ACA6", "#6E4A35", "#F6ECDC"],
+  "hero": "tiled board: muted studio reel tile, green swirl paper panel with pink hand-script Tone your Flow drawn in, two stacked editorial photo tiles",
+  "sections": ["tiled reel + swirl hero", "move-breathe-grow figure tiles on paper textures with studio photo and reel", "three format columns with silhouette figures", "expanding level strips", "instructor switcher on brown paper", "ticket price boards", "rules/terms tab board", "map + contact tile board", "compact brown footer"],
+  "motifs": ["4px cream tile seams like a studio pinboard", "logo spiral turning with scroll", "hand-drawn white body figures", "paper textures brown/mustard/green", "olive hand-drawn oval"],
+  "components": ["TileBoard", "ScriptReveal", "LevelStrips", "InstructorSwitcher", "TicketBoard", "RulesTabs"],
+  "header": "sticky cream bar, logo left, menu right, olive book button",
+  "footer": "compact two-row on brown paper"
+}

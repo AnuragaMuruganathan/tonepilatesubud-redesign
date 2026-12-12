@@ -1,0 +1,75 @@
+{
+  "site": "tonepilatesubud",
+  "originalUrl": "https://tonepilatesubud.com/",
+  "originalDomain": "tonepilatesubud.com",
+  "siteType": "single-page",
+  "industry": "pilates-studio",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Ramona",
+    "allowed": [
+      "Ramona"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#52633D",
+      "#F2ACA6"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#46 Tactile / Textural",
+    "supporting": [
+      "#33 Organic / Biomorphic"
+    ],
+    "layout": [
+      "#62 Asymmetric Grid",
+      "#27 Bento Grid"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#71 Micro-interaction-Driven",
+      "#72 Scroll-Triggered Animation"
+    ]
+  },
+  "notes": [
+    "User: spacing must not exceed 5px -> 4px tile seams inside sections. Later correction (Dec 2026): 'no breathing space between each section' -> sections get --section-gap (clamp 14-26px) as top padding, footer too; no margins between sections.",
+    "User: no play/pause buttons, no numbers on slides or moving images.",
+    "Sticky header chosen because the single-page menu must stay reachable; sections sized to 100svh minus header.",
+    "Original lists Group reformer 3 classes at 350K but First Flow says normal 650K: kept 350K as published, flagged to user.",
+    "Motion/design references (user, Dec 2026, asked twice): 14 team redesigns. Current adoption: Lenis smooth scroll, 14px rounded cards, alternating full-width paper bands (Classes green, Instructors brown) with headings directly on the band, frosted-glass captions on class photos and a glass hours card on the hero video, two-tone headings (last words olive on light / pink on dark), hero photo deck that shuffles every 4.2s (no numbers/controls; rests on hover, focus, off-screen, reduced motion), photo unmask + light parallax, class cards rise with slight tilt. Removed after 'looks clumsy': flip cards, 40deg hinge swings, hover tilt. Not adopted: pinning, cursor followers, stat counters.",
+    "Scroll-triggered motion runs on Motion (motion.dev) at the user's request (Dec 2026): inView triggers, spring animate entrances, scroll() for photo drift and logo spiral; GSAP removed. Lenis kept for smooth scroll.",
+    "User asked for more visible animation (Dec 2026): bigger Motion entrances (rise 56px + scale .94, class cards dealt up 110px with 14deg tilt, photo unmask 1.4s from bottom or side with 1.28 zoom settle, heading words rise + straighten), 0.1s tile sequence. Trigger stays at 10% in; fades lead so nothing sits blank (QA hidden-content fails otherwise). Still no flips/hinge swings/tilt-on-hover.",
+    "Dec 2026 round: user asked for innovative animation + less content, focus on UI/UX. Copy cut to headings/names/prices: hero tagline, Experience paragraph + pillar lines, Classes line + card text, Levels intro + class descriptions, instructor quotes, Terms & conditions tab, package validity/tags gone; rules are 3-5 words. Packages became one price board with Group/Duet/Private/Cadillac tabs. Scroll-linked set pieces (desktop): headings ink in word by word (opacity only), studio photo opens from a window, pillars fill in a clip-path wave, class cards open out from a small fanned hand (scale+rotate about centre). Map opens as an iris; instructor portraits wipe up; rule spirals turn with scroll. Rule learned: scroll-linked pieces must never translate outside their own box (QA content-overflow + inner-padding measure offscreen offsets).",
+    "User reported (Dec 2026, 1920x1080 at 125% scaling = 1536x777 CSS) that hero and Experience did not fit the screen: tiles ran into the bottom screen edge because frames padded only the top. Frames now pad top AND bottom with --section-gap (clamp(14px,2.6vh,28px); 12px on short laptops), footer top padding removed. Always check 1366x657 and 1536x777 (scaled laptops), not only the QA sizes."
+  ]
+}

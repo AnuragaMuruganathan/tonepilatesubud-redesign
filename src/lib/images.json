@@ -1,0 +1,420 @@
+{
+ "studio": {
+  "w": 860,
+  "h": 764,
+  "srcs": [
+   {
+    "w": 480,
+    "src": "/images/studio-480.webp"
+   },
+   {
+    "w": 860,
+    "src": "/images/studio-860.webp"
+   }
+  ]
+ },
+ "pink-stretch": {
+  "w": 640,
+  "h": 719,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/pink-stretch-640.webp"
+   }
+  ]
+ },
+ "bw-hands": {
+  "w": 640,
+  "h": 719,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/bw-hands-640.webp"
+   }
+  ]
+ },
+ "pink-ring": {
+  "w": 640,
+  "h": 720,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/pink-ring-640.webp"
+   }
+  ]
+ },
+ "bw-bridge": {
+  "w": 640,
+  "h": 720,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/bw-bridge-640.webp"
+   }
+  ]
+ },
+ "pink-silhouette": {
+  "w": 640,
+  "h": 720,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/pink-silhouette-640.webp"
+   }
+  ]
+ },
+ "ball-smile": {
+  "w": 790,
+  "h": 988,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/ball-smile-640.webp"
+   },
+   {
+    "w": 790,
+    "src": "/images/ball-smile-790.webp"
+   }
+  ]
+ },
+ "ring-portrait": {
+  "w": 1080,
+  "h": 1620,
+  "srcs": [
+   {
+    "w": 400,
+    "src": "/images/ring-portrait-400.webp"
+   },
+   {
+    "w": 640,
+    "src": "/images/ring-portrait-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/ring-portrait-1080.webp"
+   }
+  ]
+ },
+ "three-friends": {
+  "w": 914,
+  "h": 1630,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/three-friends-640.webp"
+   },
+   {
+    "w": 914,
+    "src": "/images/three-friends-914.webp"
+   }
+  ]
+ },
+ "three-heads": {
+  "w": 1080,
+  "h": 1620,
+  "srcs": [
+   {
+    "w": 400,
+    "src": "/images/three-heads-400.webp"
+   },
+   {
+    "w": 640,
+    "src": "/images/three-heads-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/three-heads-1080.webp"
+   }
+  ]
+ },
+ "ring-reformer": {
+  "w": 1080,
+  "h": 1620,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/ring-reformer-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/ring-reformer-1080.webp"
+   }
+  ]
+ },
+ "duo-reformer": {
+  "w": 1080,
+  "h": 1620,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/duo-reformer-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/duo-reformer-1080.webp"
+   }
+  ]
+ },
+ "arms-wide": {
+  "w": 1168,
+  "h": 1752,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/arms-wide-640.webp"
+   },
+   {
+    "w": 1168,
+    "src": "/images/arms-wide-1168.webp"
+   }
+  ]
+ },
+ "duo-kneel": {
+  "w": 768,
+  "h": 1152,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/duo-kneel-640.webp"
+   },
+   {
+    "w": 768,
+    "src": "/images/duo-kneel-768.webp"
+   }
+  ]
+ },
+ "bridge-reformer": {
+  "w": 754,
+  "h": 1131,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/bridge-reformer-640.webp"
+   },
+   {
+    "w": 754,
+    "src": "/images/bridge-reformer-754.webp"
+   }
+  ]
+ },
+ "teacher-reformer": {
+  "w": 1080,
+  "h": 1620,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/teacher-reformer-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/teacher-reformer-1080.webp"
+   }
+  ]
+ },
+ "team": {
+  "w": 459,
+  "h": 786,
+  "srcs": [
+   {
+    "w": 459,
+    "src": "/images/team-459.webp"
+   }
+  ]
+ },
+ "dita": {
+  "w": 1080,
+  "h": 1350,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/dita-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/dita-1080.webp"
+   }
+  ]
+ },
+ "natasya": {
+  "w": 1080,
+  "h": 1350,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/natasya-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/natasya-1080.webp"
+   }
+  ]
+ },
+ "dea": {
+  "w": 1080,
+  "h": 1350,
+  "srcs": [
+   {
+    "w": 640,
+    "src": "/images/dea-640.webp"
+   },
+   {
+    "w": 1080,
+    "src": "/images/dea-1080.webp"
+   }
+  ]
+ },
+ "tex-brown": {
+  "w": 951,
+  "h": 830,
+  "srcs": [
+   {
+    "w": 951,
+    "src": "/images/tex-brown-951.webp"
+   }
+  ]
+ },
+ "tex-mustard": {
+  "w": 958,
+  "h": 839,
+  "srcs": [
+   {
+    "w": 958,
+    "src": "/images/tex-mustard-958.webp"
+   }
+  ]
+ },
+ "tex-green": {
+  "w": 958,
+  "h": 837,
+  "srcs": [
+   {
+    "w": 958,
+    "src": "/images/tex-green-958.webp"
+   }
+  ]
+ },
+ "swirl-green": {
+  "w": 960,
+  "h": 1439,
+  "srcs": [
+   {
+    "w": 960,
+    "src": "/images/swirl-green-960.webp"
+   }
+  ]
+ },
+ "fig-move": {
+  "w": 420,
+  "h": 795,
+  "srcs": [
+   {
+    "w": 200,
+    "src": "/images/fig-move-200.webp"
+   },
+   {
+    "w": 420,
+    "src": "/images/fig-move-420.webp"
+   }
+  ]
+ },
+ "fig-breathe": {
+  "w": 520,
+  "h": 618,
+  "srcs": [
+   {
+    "w": 260,
+    "src": "/images/fig-breathe-260.webp"
+   },
+   {
+    "w": 520,
+    "src": "/images/fig-breathe-520.webp"
+   }
+  ]
+ },
+ "fig-grow": {
+  "w": 520,
+  "h": 576,
+  "srcs": [
+   {
+    "w": 260,
+    "src": "/images/fig-grow-260.webp"
+   },
+   {
+    "w": 520,
+    "src": "/images/fig-grow-520.webp"
+   }
+  ]
+ },
+ "fig-private": {
+  "w": 120,
+  "h": 238,
+  "srcs": [
+   {
+    "w": 120,
+    "src": "/images/fig-private-120.webp"
+   }
+  ]
+ },
+ "fig-duet": {
+  "w": 200,
+  "h": 152,
+  "srcs": [
+   {
+    "w": 200,
+    "src": "/images/fig-duet-200.webp"
+   }
+  ]
+ },
+ "fig-group": {
+  "w": 200,
+  "h": 168,
+  "srcs": [
+   {
+    "w": 200,
+    "src": "/images/fig-group-200.webp"
+   }
+  ]
+ },
+ "script-tone-your-flow": {
+  "w": 806,
+  "h": 536,
+  "srcs": [
+   {
+    "w": 420,
+    "src": "/images/script-tone-your-flow-420.webp"
+   },
+   {
+    "w": 806,
+    "src": "/images/script-tone-your-flow-806.webp"
+   }
+  ]
+ },
+ "script-first-flow": {
+  "w": 600,
+  "h": 238,
+  "srcs": [
+   {
+    "w": 300,
+    "src": "/images/script-first-flow-300.webp"
+   },
+   {
+    "w": 600,
+    "src": "/images/script-first-flow-600.webp"
+   }
+  ]
+ },
+ "spiral": {
+  "w": 547,
+  "h": 546,
+  "srcs": [
+   {
+    "w": 192,
+    "src": "/images/spiral-192.webp"
+   },
+   {
+    "w": 547,
+    "src": "/images/spiral-547.webp"
+   }
+  ]
+ }
+}
